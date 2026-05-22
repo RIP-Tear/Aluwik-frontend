@@ -1,5 +1,7 @@
 // Product/Service Schema helpers for offer pages
 
+const BASE_URL = "https://aluwik.pl";
+
 export const createProductSchema = ({
   name,
   description,
@@ -17,8 +19,8 @@ export const createProductSchema = ({
   "@type": "Product",
   name,
   description,
-  image: `https://www.aluwik.pl${image}`,
-  url: `https://www.aluwik.pl${url}`,
+  image: `${BASE_URL}${image}`,
+  url: `${BASE_URL}${url}`,
   brand: {
     "@type": "Brand",
     name: "ALUWIK",
@@ -26,7 +28,7 @@ export const createProductSchema = ({
   manufacturer: {
     "@type": "Organization",
     name: "ALUWIK",
-    url: "https://www.aluwik.pl",
+    url: BASE_URL,
   },
   category,
   offers: {
@@ -42,7 +44,7 @@ export const createProductSchema = ({
     seller: {
       "@type": "Organization",
       name: "ALUWIK",
-      url: "https://www.aluwik.pl",
+      url: BASE_URL,
     },
     itemCondition: "https://schema.org/NewCondition",
     areaServed: {
@@ -80,11 +82,11 @@ export const createServiceSchema = ({
   serviceType,
   name,
   description,
-  url: `https://www.aluwik.pl${url}`,
+  url: `${BASE_URL}${url}`,
   provider: {
     "@type": "LocalBusiness",
     name: "ALUWIK",
-    url: "https://www.aluwik.pl",
+    url: BASE_URL,
     address: {
       "@type": "PostalAddress",
       streetAddress: "Aleja Solidarności 8",
@@ -151,27 +153,27 @@ export const createBlogPostingSchema = ({
   "@type": "BlogPosting",
   headline: title,
   description,
-  image: image.startsWith("http") ? image : `https://www.aluwik.pl${image}`,
-  url: `https://www.aluwik.pl${url}`,
+  image: image.startsWith("http") ? image : `${BASE_URL}${image}`,
+  url: `${BASE_URL}${url}`,
   datePublished,
   dateModified: dateModified || datePublished,
   author: {
     "@type": "Organization",
     name: author,
-    url: "https://www.aluwik.pl",
+    url: BASE_URL,
   },
   publisher: {
     "@type": "Organization",
     name: "ALUWIK",
-    url: "https://www.aluwik.pl",
+    url: BASE_URL,
     logo: {
       "@type": "ImageObject",
-      url: "https://www.aluwik.pl/logos/logo.svg",
+      url: `${BASE_URL}/logos/logo.svg`,
     },
   },
   mainEntityOfPage: {
     "@type": "WebPage",
-    "@id": `https://www.aluwik.pl${url}`,
+    "@id": `${BASE_URL}${url}`,
   },
   inLanguage: "pl-PL",
 });

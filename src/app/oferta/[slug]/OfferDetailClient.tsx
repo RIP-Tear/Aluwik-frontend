@@ -45,9 +45,9 @@ export default function OfferDetailClient({ slug }: Props) {
 
   // Breadcrumbs schema (tylko dla SEO, bez renderowania)
   const breadcrumbSchema = createBreadcrumbSchema([
-    { name: "Strona główna", url: "https://www.aluwik.pl/" },
-    { name: "Oferta", url: "https://www.aluwik.pl/oferta/" },
-    { name: offer.title, url: `https://www.aluwik.pl/oferta/${slug}/` },
+    { name: "Strona główna", url: "https://aluwik.pl/" },
+    { name: "Oferta", url: "https://aluwik.pl/oferta/" },
+    { name: offer.title, url: `https://aluwik.pl/oferta/${slug}/` },
   ]);
 
   return (

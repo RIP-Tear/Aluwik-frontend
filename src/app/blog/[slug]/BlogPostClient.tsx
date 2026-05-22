@@ -35,9 +35,9 @@ export default function BlogPostClient({ slug }: Props) {
 
   // Breadcrumbs schema (tylko dla SEO, bez renderowania)
   const breadcrumbSchema = createBreadcrumbSchema([
-    { name: "Strona główna", url: "https://www.aluwik.pl/" },
-    { name: "Blog", url: "https://www.aluwik.pl/blog/" },
-    { name: post.title, url: `https://www.aluwik.pl/blog/${slug}/` },
+    { name: "Strona główna", url: "https://aluwik.pl/" },
+    { name: "Blog", url: "https://aluwik.pl/blog/" },
+    { name: post.title, url: `https://aluwik.pl/blog/${slug}/` },
   ]);
 
   return (

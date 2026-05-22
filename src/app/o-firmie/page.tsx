@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     title: "O firmie ALUWIK | Producent stolarki aluminiowej z Tczewa",
     description:
       "ALUWIK - doświadczony producent stolarki aluminiowej z Tczewa. Okna Tczew, drzwi aluminiowe, pergole Tczew, ogrody zimowe. Stolarka okienna pomorskie z certyfikatami.",
-    url: "https://www.aluwik.pl/o-firmie/",
+    url: "https://aluwik.pl/o-firmie/",
   },
   twitter: {
     description:

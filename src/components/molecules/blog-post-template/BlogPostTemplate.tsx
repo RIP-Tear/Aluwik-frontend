@@ -7,6 +7,61 @@ import Image from "next/image";
 import { blogPosts } from "@/utils/mock/blogPosts";
 import { MoveUpRight } from "lucide-react";
 
+const offerLinkByPostSlug: Record<string, { href: string; label: string }> = {
+  "fabryka-okien-aluminiowych": {
+    href: "/oferta/okna-aluminiowe",
+    label: "Zobacz ofertę okien aluminiowych",
+  },
+  "okna-aluminiowe-na-wymiar": {
+    href: "/oferta/okna-aluminiowe",
+    label: "Sprawdź okna aluminiowe na wymiar",
+  },
+  "montaz-fasad-aluminiowych": {
+    href: "/oferta/fasady",
+    label: "Zobacz ofertę fasad aluminiowych",
+  },
+  "producent-stolarki-aluminiowej": {
+    href: "/oferta",
+    label: "Poznaj pełną ofertę ALUWIK",
+  },
+  "szklane-scianki-dzialowe-biuro": {
+    href: "/oferta/scianka-dzialowa-szklana",
+    label: "Zobacz ścianki działowe szklane",
+  },
+  "swietliki-dachowe-aluminiowe": {
+    href: "/oferta/swietliki-dachowe",
+    label: "Sprawdź świetliki dachowe",
+  },
+  "zabudowy-aluminiowe": {
+    href: "/oferta/zabudowania-zewnetrzne",
+    label: "Zobacz zabudowania aluminiowe",
+  },
+  "okna-tczew": {
+    href: "/oferta/okna-aluminiowe",
+    label: "Sprawdź ofertę okien aluminiowych",
+  },
+  "drzwi-aluminiowe-tczew": {
+    href: "/oferta/drzwi-aluminiowe",
+    label: "Zobacz drzwi aluminiowe",
+  },
+  "pergole-tczew": {
+    href: "/oferta/zadaszenia-tarasow",
+    label: "Poznaj zadaszenia tarasów",
+  },
+  "ogrod-zimowy-idealny": {
+    href: "/oferta/ogrody-zimowe",
+    label: "Zobacz ogrody zimowe",
+  },
+  "zalety-drzwi-przesuwnych": {
+    href: "/oferta/systemy-drzwi-przesuwanych",
+    label: "Sprawdź systemy drzwi przesuwnych",
+  },
+  "drzwi-przeciwpozarowe": {
+    href: "/oferta/drzwi-przeciwpozarowe",
+    label: "Zobacz drzwi przeciwpożarowe",
+  },
+};
+
 type BlogPostSection = {
   heading: string;
   text?: string;
@@ -30,6 +85,7 @@ const BlogPostTemplate = ({
   sections,
 }: BlogPostTemplateProps) => {
   const relatedPosts = blogPosts.filter(post => post.href !== slug).slice(0, 3);
+  const relatedOffer = offerLinkByPostSlug[slug];
 
   return (
     <>
@@ -73,6 +129,18 @@ const BlogPostTemplate = ({
             <div className="relative w-full h-[250px] rounded-xl overflow-hidden border-2 border-orangeAccent">
               <Image src={heroImage.src} alt={heroImage.alt} fill className="object-cover" />
             </div>
+
+            {relatedOffer && (
+              <div className="rounded-xl border border-orangeAccent bg-white p-4">
+                <Heading
+                  label="Powiązana oferta"
+                  as="h4"
+                  size={18}
+                  className="mb-3 text-orangeAccent"
+                />
+                <Button label={relatedOffer.label} color="black" size={14} href={relatedOffer.href} />
+              </div>
+            )}
 
             <div className="border border-orangeAccent" />
 

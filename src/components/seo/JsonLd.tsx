@@ -1,5 +1,7 @@
 import React from "react";
 
+const BASE_URL = "https://aluwik.pl";
+
 interface JsonLdProps {
   data: Record<string, any>;
 }
@@ -16,10 +18,11 @@ export function JsonLd({ data }: JsonLdProps) {
 // Organization Schema
 export const organizationSchema = {
   "@context": "https://schema.org",
+  "@id": `${BASE_URL}/#organization`,
   "@type": "Organization",
   name: "ALUWIK",
-  url: "https://www.aluwik.pl",
-  logo: "https://www.aluwik.pl/logos/logo.svg",
+  url: BASE_URL,
+  logo: `${BASE_URL}/logos/logo.svg`,
   description:
     "ALUWIK to producent wysokiej jakości stolarki aluminiowej: okien, drzwi, fasad i ogrodów zimowych.",
   foundingDate: "2010",
@@ -57,9 +60,9 @@ export const organizationSchema = {
 export const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://www.aluwik.pl/#localbusiness",
+  "@id": `${BASE_URL}/#localbusiness`,
   name: "ALUWIK - Stolarka Aluminiowa",
-  image: "https://www.aluwik.pl/logos/logo.svg",
+  image: `${BASE_URL}/logos/logo.svg`,
   description:
     "Producent stolarki aluminiowej w Tczewie. Oferujemy okna, drzwi, fasady i ogrody zimowe z profili Aluprof i Ponzio.",
   address: {
@@ -75,7 +78,7 @@ export const localBusinessSchema = {
     latitude: 54.0892,
     longitude: 18.7767,
   },
-  url: "https://www.aluwik.pl",
+  url: BASE_URL,
   telephone: "+48-609-604-571",
   priceRange: "$$",
   openingHoursSpecification: [
@@ -86,33 +89,65 @@ export const localBusinessSchema = {
       closes: "16:00",
     },
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5",
-    reviewCount: "1",
-  },
 };
 
 // Website Schema
 export const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://www.aluwik.pl/#website",
-  url: "https://www.aluwik.pl",
+  "@id": `${BASE_URL}/#website`,
+  url: BASE_URL,
   name: "ALUWIK",
   description: "Producent stolarki aluminiowej",
   publisher: {
-    "@id": "https://www.aluwik.pl/#organization",
-  },
-  potentialAction: {
-    "@type": "SearchAction",
-    target: {
-      "@type": "EntryPoint",
-      urlTemplate: "https://www.aluwik.pl/oferta?search={search_term_string}",
-    },
-    "query-input": "required name=search_term_string",
+    "@id": `${BASE_URL}/#organization`,
   },
   inLanguage: "pl-PL",
+};
+
+export const serviceCatalogSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Oferta ALUWIK",
+  itemListOrder: "https://schema.org/ItemListUnordered",
+  numberOfItems: 5,
+  itemListElement: [
+    {
+      "@type": "Service",
+      position: 1,
+      name: "Okna aluminiowe",
+      url: `${BASE_URL}/oferta/okna-aluminiowe/`,
+      provider: { "@id": `${BASE_URL}/#localbusiness` },
+    },
+    {
+      "@type": "Service",
+      position: 2,
+      name: "Drzwi aluminiowe",
+      url: `${BASE_URL}/oferta/drzwi-aluminiowe/`,
+      provider: { "@id": `${BASE_URL}/#localbusiness` },
+    },
+    {
+      "@type": "Service",
+      position: 3,
+      name: "Fasady aluminiowe",
+      url: `${BASE_URL}/oferta/fasady/`,
+      provider: { "@id": `${BASE_URL}/#localbusiness` },
+    },
+    {
+      "@type": "Service",
+      position: 4,
+      name: "Ogrody zimowe",
+      url: `${BASE_URL}/oferta/ogrody-zimowe/`,
+      provider: { "@id": `${BASE_URL}/#localbusiness` },
+    },
+    {
+      "@type": "Service",
+      position: 5,
+      name: "Systemy przesuwne",
+      url: `${BASE_URL}/oferta/systemy-drzwi-przesuwanych/`,
+      provider: { "@id": `${BASE_URL}/#localbusiness` },
+    },
+  ],
 };
 
 // Breadcrumb utility function
