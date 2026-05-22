@@ -166,7 +166,7 @@ export const Footer = () => {
         </div>
         <div className="mt-10 flex justify-center items-center text-xs gap-2 text-center">
           <Text
-            text="© 2025 ALUWIK · Wszelkie prawa zastrzeżone"
+            text="© 2026 ALUWIK · Wszelkie prawa zastrzeżone"
             size={14}
             className="text-greyVariant"
           />{" "}

@@ -29,7 +29,13 @@ const BlogPreview = () => {
         <div className="p-4">
           <Heading label={first.title} as="h3" size={24} className="text-orangeAccent mb-2" />
           <Text text={first.excerpt} size={16} />
-          <div className="flex justify-end mt-4">
+          <div className="flex items-center justify-between gap-4 mt-4">
+            <Text
+              as="span"
+              text={first.date}
+              size={14}
+              className="inline-flex items-center rounded-full border border-orangeAccent/20 bg-orangeAccent/10 px-3 py-1 text-orangeAccent"
+            />
             <Button
               label="Czytaj"
               color="black"
@@ -61,7 +67,13 @@ const BlogPreview = () => {
                 <Heading label={post.title} as="h4" size={16} className="mb-2 text-orangeAccent" />
                 <Text text={post.excerpt} size={14} />
               </div>
-              <div className="flex justify-end mt-4">
+              <div className="flex items-center justify-between gap-4 mt-4">
+                <Text
+                  as="span"
+                  text={post.date}
+                  size={14}
+                  className="inline-flex items-center rounded-full border border-orangeAccent/20 bg-orangeAccent/10 px-3 py-1 text-orangeAccent"
+                />
                 <Button
                   label="Czytaj"
                   color="black"

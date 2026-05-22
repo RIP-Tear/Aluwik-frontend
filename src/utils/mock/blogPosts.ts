@@ -8,6 +8,30 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    title: "Montaż fasad aluminiowych – co warto wiedzieć przed realizacją inwestycji?",
+    excerpt:
+      "Poznaj najważniejsze informacje dotyczące montażu fasad aluminiowych. Dowiedz się, jak wygląda proces instalacji, jakie są zalety fasad aluminiowych oraz dlaczego precyzyjny montaż ma kluczowe znaczenie.",
+    image: "/blog/montaz-fasad-aluminiowych.webp",
+    date: "Maj 2026",
+    href: "montaz-fasad-aluminiowych",
+  },
+  {
+    title: "Okna aluminiowe na wymiar – idealne rozwiązanie do nowoczesnych projektów",
+    excerpt:
+      "Sprawdź, dlaczego okna aluminiowe na wymiar są coraz częściej wybierane do domów, apartamentów i budynków komercyjnych. Poznaj zalety indywidualnych projektów oraz możliwości nowoczesnych systemów aluminiowych.",
+    image: "/blog/okna-aluminiowe-na-wymiar.webp",
+    date: "Kwiecień 2026",
+    href: "okna-aluminiowe-na-wymiar",
+  },
+  {
+    title: "Fabryka okien aluminiowych – jak wygląda produkcja nowoczesnych systemów aluminiowych?",
+    excerpt:
+      "Dowiedz się, jak działa nowoczesna fabryka okien aluminiowych, jakie technologie są wykorzystywane podczas produkcji oraz dlaczego aluminium stało się jednym z najczęściej wybieranych materiałów w nowoczesnym budownictwie.",
+    image: "/blog/fabryka-okien-aluminiowych.webp",
+    date: "Marzec 2026",
+    href: "fabryka-okien-aluminiowych",
+  },
+  {
     title: "Markizy Tczew – skuteczna ochrona przed słońcem i komfort na tarasie",
     excerpt:
       "Markizy Tczew – nowoczesne systemy osłonowe chroniące przed słońcem. Komfort na tarasie i profesjonalny montaż od lokalnego producenta.",

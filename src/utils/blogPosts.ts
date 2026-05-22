@@ -12,6 +12,9 @@ import OgrodZimowyIdealny from "@/components/organisms/blog-page/posts/OgrodZimo
 import SzklaneScianki from "@/components/organisms/blog-page/posts/SzklaneScianki";
 import ProducentStolarki from "@/components/organisms/blog-page/posts/ProducentStolarki";
 import MarkizyTczew from "@/components/organisms/blog-page/posts/MarkizyTczew";
+import FabrykaOkienAluminiowych from "@/components/organisms/blog-page/posts/FabrykaOkienAluminiowych";
+import OknaAluminioweNaWymiar from "@/components/organisms/blog-page/posts/OknaAluminioweNaWymiar";
+import MontazFasadAluminiowych from "@/components/organisms/blog-page/posts/MontazFasadAluminiowych";
 
 export type BlogPostData = {
   component: ComponentType;
@@ -22,6 +25,30 @@ export type BlogPostData = {
 };
 
 export const blogPosts: Record<string, BlogPostData> = {
+  "montaz-fasad-aluminiowych": {
+    component: MontazFasadAluminiowych,
+    title: "Montaż fasad aluminiowych – co warto wiedzieć przed realizacją inwestycji?",
+    description:
+      "Poznaj najważniejsze informacje dotyczące montażu fasad aluminiowych. Dowiedz się, jak wygląda proces instalacji, jakie są zalety fasad aluminiowych oraz dlaczego precyzyjny montaż ma kluczowe znaczenie.",
+    date: "2026-05-01",
+    image: "/blog/montaz-fasad-aluminiowych.webp",
+  },
+  "okna-aluminiowe-na-wymiar": {
+    component: OknaAluminioweNaWymiar,
+    title: "Okna aluminiowe na wymiar – idealne rozwiązanie do nowoczesnych projektów",
+    description:
+      "Sprawdź, dlaczego okna aluminiowe na wymiar są coraz częściej wybierane do domów, apartamentów i budynków komercyjnych. Poznaj zalety indywidualnych projektów oraz możliwości nowoczesnych systemów aluminiowych.",
+    date: "2026-04-01",
+    image: "/blog/okna-aluminiowe-na-wymiar.webp",
+  },
+  "fabryka-okien-aluminiowych": {
+    component: FabrykaOkienAluminiowych,
+    title: "Fabryka okien aluminiowych – jak wygląda produkcja nowoczesnych systemów aluminiowych?",
+    description:
+      "Dowiedz się, jak działa nowoczesna fabryka okien aluminiowych, jakie technologie są wykorzystywane podczas produkcji oraz dlaczego aluminium stało się jednym z najczęściej wybieranych materiałów w nowoczesnym budownictwie.",
+    date: "2026-03-01",
+    image: "/blog/fabryka-okien-aluminiowych.webp",
+  },
   "zalety-drzwi-przesuwnych": {
     component: ZaletyDzwiPrzesuwanych,
     title: "5 zalet drzwi przesuwnych w nowoczesnych wnętrzach",
