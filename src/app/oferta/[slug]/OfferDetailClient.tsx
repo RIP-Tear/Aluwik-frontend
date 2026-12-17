@@ -7,7 +7,7 @@ import { Footer } from "@/components/molecules/footer/Footer";
 import NavbarContact from "@/components/molecules/navbar-contact/NavbarContact";
 import ContactHero from "@/components/organisms/home-page/ContactHero";
 import { offerPages } from "@/utils/offerPages";
-import { JsonLd, createBreadcrumbSchema } from "@/components/seo/JsonLd";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { createProductSchema, createServiceSchema } from "@/components/seo/schemas";
 import HolidayNavbar from "@/components/molecules/holiday-navbar/HolidayNavbar";
 
@@ -43,18 +43,10 @@ export default function OfferDetailClient({ slug }: Props) {
     url: `/oferta/${slug}/`,
   });
 
-  // Breadcrumbs schema (tylko dla SEO, bez renderowania)
-  const breadcrumbSchema = createBreadcrumbSchema([
-    { name: "Strona główna", url: "https://aluwik.pl/" },
-    { name: "Oferta", url: "https://aluwik.pl/oferta/" },
-    { name: offer.title, url: `https://aluwik.pl/oferta/${slug}/` },
-  ]);
-
   return (
     <>
       <JsonLd data={productSchema} />
       <JsonLd data={serviceSchema} />
-      <JsonLd data={breadcrumbSchema} />
       <HolidayNavbar />
       <div className="hidden xl:block">
         <NavbarContact />

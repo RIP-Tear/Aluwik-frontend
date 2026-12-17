@@ -17,7 +17,7 @@ const AboutPage = () => {
               label="Nasza historia i doświadczenie"
               size={36}
               className="text-start mb-6"
-              as="h1"
+              as="h2"
               highlightWords={["doświadczenie"]}
             />
             <div className="space-y-4">

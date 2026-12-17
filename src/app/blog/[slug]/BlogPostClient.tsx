@@ -6,7 +6,7 @@ import { Footer } from "@/components/molecules/footer/Footer";
 import NavbarContact from "@/components/molecules/navbar-contact/NavbarContact";
 import ContactHero from "@/components/organisms/home-page/ContactHero";
 import { blogPosts } from "@/utils/blogPosts";
-import { JsonLd, createBreadcrumbSchema } from "@/components/seo/JsonLd";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { createBlogPostingSchema } from "@/components/seo/schemas";
 import HolidayNavbar from "@/components/molecules/holiday-navbar/HolidayNavbar";
 
@@ -29,21 +29,13 @@ export default function BlogPostClient({ slug }: Props) {
     description: post.description,
     image: post.image || `/blog/${slug}.webp`,
     url: `/blog/${slug}/`,
-    datePublished: post.date || new Date().toISOString(),
-    dateModified: post.date || new Date().toISOString(),
+    datePublished: post.date || "2025-01-01",
+    dateModified: post.date || "2025-01-01",
   });
-
-  // Breadcrumbs schema (tylko dla SEO, bez renderowania)
-  const breadcrumbSchema = createBreadcrumbSchema([
-    { name: "Strona główna", url: "https://aluwik.pl/" },
-    { name: "Blog", url: "https://aluwik.pl/blog/" },
-    { name: post.title, url: `https://aluwik.pl/blog/${slug}/` },
-  ]);
 
   return (
     <>
       <JsonLd data={blogSchema} />
-      <JsonLd data={breadcrumbSchema} />
       <HolidayNavbar />
       <div className="hidden xl:block">
         <NavbarContact />

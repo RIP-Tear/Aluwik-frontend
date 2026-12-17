@@ -30,6 +30,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: post.description,
       url: `https://aluwik.pl/blog/${slug}/`,
       type: "article",
+      locale: "pl_PL",
+      siteName: "ALUWIK",
       publishedTime: post.date,
       authors: ["ALUWIK"],
       images: [

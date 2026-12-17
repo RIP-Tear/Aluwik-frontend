@@ -43,24 +43,30 @@ export const organizationSchema = {
     },
     {
       "@type": "ContactPoint",
-      telephone: "+48-798-953-877",
+      telephone: "+48-886-347-417",
       contactType: "sales",
       areaServed: "PL",
       availableLanguage: "Polish",
     },
   ],
   sameAs: [
-    // Dodaj tutaj linki do mediów społecznościowych gdy są dostępne
-    // "https://www.facebook.com/aluwik",
-    // "https://www.instagram.com/aluwik",
+    "https://www.facebook.com/profile.php?id=61577515076852",
+    "https://www.instagram.com/aluwik_pl/",
   ],
 };
 
 // LocalBusiness Schema
 export const localBusinessSchema = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": "HomeAndConstructionBusiness",
   "@id": `${BASE_URL}/#localbusiness`,
+  parentOrganization: { "@id": `${BASE_URL}/#organization` },
+  areaServed: { "@type": "AdministrativeArea", name: "Województwo pomorskie" },
+  hasMap: "https://www.google.com/maps/search/?api=1&query=54.0892,18.7767",
+  sameAs: [
+    "https://www.facebook.com/profile.php?id=61577515076852",
+    "https://www.instagram.com/aluwik_pl/",
+  ],
   name: "ALUWIK - Stolarka Aluminiowa",
   image: `${BASE_URL}/logos/logo.svg`,
   description:

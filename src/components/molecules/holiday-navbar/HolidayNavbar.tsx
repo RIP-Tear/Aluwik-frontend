@@ -1,9 +1,21 @@
+"use client";
+
 import { Text } from "@/components/atoms/text/Text";
 import { Snowflake } from "lucide-react";
-import React from "react";
+import React, { useEffect, useState } from "react";
 import styles from "./holiday-navbar.module.css";
 
+const HIDE_FROM = new Date(2027, 0, 12);
+
 const HolidayNavbar = () => {
+  const [visible, setVisible] = useState(true);
+
+  useEffect(() => {
+    if (Date.now() >= HIDE_FROM.getTime()) setVisible(false);
+  }, []);
+
+  if (!visible) return null;
+
   return (
     <div className={styles.holidayNavbar}>
       <div className={styles.snowflakes}>

@@ -83,7 +83,7 @@ Dbamy o to, aby satysfakcja z wybranych rozwiązań szła w parze z atrakcyjnymi
                   >
                     <Image
                       src={src}
-                      alt={`Realizacja ${index}`}
+                      alt={`Realizacja ALUWIK - stolarka aluminiowa, zdjęcie ${index + 1}`}
                       fill
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 300px"
                       className="object-cover"

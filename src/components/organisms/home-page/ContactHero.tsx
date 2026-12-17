@@ -11,7 +11,7 @@ const ContactHero = () => {
       <div className="absolute inset-0 -z-10">
         <Image
           src="/backgrounds/contactBg.webp"
-          alt="Kontakt"
+          alt=""
           fill
           className="object-cover"
           priority

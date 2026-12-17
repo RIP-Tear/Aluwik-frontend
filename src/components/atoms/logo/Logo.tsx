@@ -14,7 +14,7 @@ export const Logo = ({ className, white = false }: LogoProps) => {
     <div className={clsx("w-[160px] sm:w-[200px]", className)}>
       <Image
         src={logoSrc}
-        alt="logo"
+        alt="ALUWIK - logo"
         width={200}
         height={200}
         className="-mt-[10px] w-full h-auto"

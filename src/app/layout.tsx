@@ -26,41 +26,6 @@ export const metadata: Metadata = {
   },
   description:
     "ALUWIK to producent wysokiej jakości stolarki aluminiowej: okien, drzwi, fasad i ogrodów zimowych. Oferujemy trwałe rozwiązania z profili Aluprof i Ponzio dla klientów indywidualnych i firm.",
-  keywords: [
-    "aluwik",
-    "aluwik tczew",
-    "producent aluwik",
-    "stolarka aluminiowa",
-    "okna aluminiowe",
-    "drzwi aluminiowe",
-    "fasady aluminiowe",
-    "ogrody zimowe",
-    "pergole aluminiowe",
-    "systemy przesuwne aluminiowe",
-    "producent stolarki aluminiowej",
-    "producent stolarki aluminiowej Tczew",
-    "okna aluminiowe Tczew",
-    "drzwi aluminiowe Tczew",
-    "pergole tarasowe Tczew",
-    "ogrody zimowe Tczew",
-    "systemy okienno-drzwiowe aluminiowe",
-    "aluminiowe drzwi przeciwpożarowe",
-    "aluminiowe fasady przeciwpożarowe",
-    "Aluprof",
-    "Ponzio",
-    "profile aluminiowe Aluprof",
-    "systemy Ponzio",
-    "montaż stolarki aluminiowej",
-    "produkcja stolarki aluminiowej",
-    "okna aluminiowe z montażem",
-    "drzwi aluminiowe na wymiar",
-    "fasady aluminiowe producent",
-    "stolarka aluminiowa pomorskie",
-    "okna Tczew",
-    "drzwi Tczew",
-    "zadaszenia tarasu pomorskie",
-    "systemy przesuwne pomorskie",
-  ],
   authors: [{ name: "ALUWIK" }],
   robots: {
     index: true,
@@ -122,8 +87,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <JsonLd data={organizationSchema} />
         <JsonLd data={localBusinessSchema} />
         <JsonLd data={websiteSchema} />

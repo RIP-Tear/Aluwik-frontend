@@ -31,27 +31,6 @@ export const createProductSchema = ({
     url: BASE_URL,
   },
   category,
-  offers: {
-    "@type": "Offer",
-    availability: "https://schema.org/InStock",
-    priceCurrency: "PLN",
-    priceSpecification: {
-      "@type": "PriceSpecification",
-      priceCurrency: "PLN",
-      price: "0",
-      valueAddedTaxIncluded: true,
-    },
-    seller: {
-      "@type": "Organization",
-      name: "ALUWIK",
-      url: BASE_URL,
-    },
-    itemCondition: "https://schema.org/NewCondition",
-    areaServed: {
-      "@type": "Country",
-      name: "Polska",
-    },
-  },
   additionalProperty: [
     {
       "@type": "PropertyValue",
@@ -83,20 +62,7 @@ export const createServiceSchema = ({
   name,
   description,
   url: `${BASE_URL}${url}`,
-  provider: {
-    "@type": "LocalBusiness",
-    name: "ALUWIK",
-    url: BASE_URL,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Aleja Solidarności 8",
-      addressLocality: "Tczew",
-      addressRegion: "Pomorskie",
-      postalCode: "83-110",
-      addressCountry: "PL",
-    },
-    telephone: "+48-609-604-571",
-  },
+  provider: { "@id": `${BASE_URL}/#localbusiness` },
   areaServed: {
     "@type": "State",
     name: "Pomorskie",

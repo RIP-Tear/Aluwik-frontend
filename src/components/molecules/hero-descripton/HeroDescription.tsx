@@ -14,7 +14,7 @@ const HeroDescription: React.FC<HeroDescriptionProps> = ({ text, className, imag
   return (
     <div className="relative w-full">
       <div className="absolute inset-0 -z-10">
-        <Image src={image} alt="Zdjęcie tła sekcji" fill className="object-cover" priority />
+        <Image src={image} alt="" fill className="object-cover" priority />
       </div>
       <PageSection className={clsx(className)}>
         <div className="sm:w-3/4 py-5 sm:py-10">

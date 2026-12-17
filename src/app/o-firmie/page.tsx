@@ -61,12 +61,25 @@ export const metadata: Metadata = {
     canonical: "https://aluwik.pl/o-firmie/",
   },
   openGraph: {
+    type: "website",
+    locale: "pl_PL",
+    siteName: "ALUWIK",
+    images: [
+      {
+        url: "https://aluwik.pl/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Okna, drzwi i ogrody zimowe od ALUWIK",
+      },
+    ],
     title: "O firmie ALUWIK | Producent stolarki aluminiowej z Tczewa",
     description:
       "ALUWIK - doświadczony producent stolarki aluminiowej z Tczewa. Okna Tczew, drzwi aluminiowe, pergole Tczew, ogrody zimowe. Stolarka okienna pomorskie z certyfikatami.",
     url: "https://aluwik.pl/o-firmie/",
   },
   twitter: {
+    card: "summary_large_image",
+    images: ["https://aluwik.pl/og-image.jpg"],
     description:
       "ALUWIK - producent stolarki aluminiowej Tczew. Okna Tczew, drzwi aluminiowe, pergole Tczew, stolarka okienna pomorskie.",
   },
