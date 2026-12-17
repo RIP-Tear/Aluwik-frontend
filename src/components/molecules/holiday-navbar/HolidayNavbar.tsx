@@ -27,7 +27,7 @@ const HolidayNavbar = () => {
 
         <div className={styles.messageWrapper}>
           <Text
-            text="Przerwa świąteczna: 24 grudnia - 6 stycznia"
+            text="Przerwa świąteczna: 24 grudnia - 11 stycznia"
             size={18}
             className={styles.dateText}
           />

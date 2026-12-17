@@ -9,7 +9,7 @@ import ContactHero from "@/components/organisms/home-page/ContactHero";
 import { offerPages } from "@/utils/offerPages";
 import { JsonLd, createBreadcrumbSchema } from "@/components/seo/JsonLd";
 import { createProductSchema, createServiceSchema } from "@/components/seo/schemas";
-// import HolidayNavbar from "@/components/molecules/holiday-navbar/HolidayNavbar";
+import HolidayNavbar from "@/components/molecules/holiday-navbar/HolidayNavbar";
 
 type Props = {
   slug: string;
@@ -55,7 +55,7 @@ export default function OfferDetailClient({ slug }: Props) {
       <JsonLd data={productSchema} />
       <JsonLd data={serviceSchema} />
       <JsonLd data={breadcrumbSchema} />
-      {/* <HolidayNavbar /> */}
+      <HolidayNavbar />
       <div className="hidden xl:block">
         <NavbarContact />
       </div>

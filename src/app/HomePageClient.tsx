@@ -6,7 +6,7 @@ import NavbarContact from "@/components/molecules/navbar-contact/NavbarContact";
 import { Footer } from "@/components/molecules/footer/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { createFAQSchema } from "@/components/seo/schemas";
-// import HolidayNavbar from "@/components/molecules/holiday-navbar/HolidayNavbar";
+import HolidayNavbar from "@/components/molecules/holiday-navbar/HolidayNavbar";
 
 const faqData = [
   {
@@ -42,7 +42,7 @@ export default function HomePageClient() {
   return (
     <>
       <JsonLd data={faqSchema} />
-      {/* <HolidayNavbar /> */}
+      <HolidayNavbar />
       <div className="hidden xl:block">
         <NavbarContact />
       </div>
